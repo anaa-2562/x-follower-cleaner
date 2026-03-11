@@ -1,0 +1,9 @@
+.env
+x.com_cookies.json
+venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+
